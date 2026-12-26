@@ -1,0 +1,8 @@
+{
+  "name": "All About Me High School Worksheet Maker",
+  "description": "Customize prompts, class info, weekly rows, doodles & themes for a printable high school All About Me vector worksheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
