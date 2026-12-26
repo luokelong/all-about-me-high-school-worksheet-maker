@@ -1,5 +1,7 @@
 # All About Me High School Worksheet Maker
 
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
 > Customize prompts, class info, weekly rows, doodles & themes
 
 Design a modern, teen-friendly first-day-of-school handout in minutes—right from your browser. **All About Me High School Worksheet Maker** helps high school teachers, advisors, and club leaders customize reflection prompts, optional class and teacher headers, student contact preferences, learning-style check-ins, weekly outside-school schedule rows, and hand-drawn vector doodles before downloading a crisp, print-ready vector PDF.
